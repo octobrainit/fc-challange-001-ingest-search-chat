@@ -1,0 +1,8 @@
+langchain-text-splitters
+langchain-openai
+langchain-community
+langchain-postgres
+pypdf
+python-dotenv
+psutil
+fpdf2

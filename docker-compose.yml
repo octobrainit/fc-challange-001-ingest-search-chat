@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: fc-challange-pgvector
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: "Xk9#mP2$$vL7nQ4wR"
+      POSTGRES_DB: fc_challange
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  pgdata:
